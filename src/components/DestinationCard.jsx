@@ -1,0 +1,11 @@
+import React from 'react';
+
+const DestinationCard = () => {
+    return (
+        <div>
+            <h2>DestinationCard</h2>
+        </div>
+    );
+};
+
+export default DestinationCard;
